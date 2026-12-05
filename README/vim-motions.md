@@ -47,6 +47,10 @@ The jumps could be:
 - Move to line `:<number of the line>`.
 - Different lsp related movements: `grt`, `grr` and so on.
 - When search brings you to some line.
+- Destination **under cursor**:
+    - `gf` opens the file path under cursor in the current buffer.
+    - `gx` opens the external link under in the browser if it could be interpreted
+      as link by nvim.
 
 Check the list of your jumps with the command `:jumps`.
 
