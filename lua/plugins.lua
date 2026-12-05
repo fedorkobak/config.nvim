@@ -29,7 +29,7 @@ return {
             vim.keymap.set("n", "<S-p>", live_grep, {})
 
             -- the commands navigation managed by telescope
-            vim.keymap.set("n", ";", builtin.commands)
+            vim.keymap.set("n", "!", builtin.commands)
 
             -- commands for not so common to use features
             vim.api.nvim_create_user_command("TelSearchHistory", builtin.search_history, {})
@@ -158,5 +158,10 @@ return {
             'echasnovski/mini.pick',
             'folke/snacks.nvim',
         },
+    },
+    {
+        'MeanderingProgrammer/render-markdown.nvim',
+        dependencies = { 'nvim-treesitter/nvim-treesitter', 'nvim-mini/mini.nvim' },            -- if you use the mini.nvim suite
+        opts = {},
     },
 }
