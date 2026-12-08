@@ -26,9 +26,11 @@ return {
             local live_grep = function()
                 builtin.live_grep({ hidden = true, no_ignore = true })
             end
-            vim.keymap.set("n", "<S-p>", live_grep, {})
+            -- shift-2
+            vim.keymap.set("n", "@", live_grep, {})
 
             -- the commands navigation managed by telescope
+            -- shift-1
             vim.keymap.set("n", "!", builtin.commands)
 
             -- commands for not so common to use features
